@@ -1,6 +1,6 @@
 module github.com/softilium/mb4
 
-go 1.18
+go 1.25.0
 
 require (
 	entgo.io/ent v0.12.4
@@ -27,6 +27,6 @@ require (
 	github.com/mitchellh/go-wordwrap v1.0.1 // indirect
 	github.com/rs/xid v1.5.0
 	github.com/zclconf/go-cty v1.14.1 // indirect
-	golang.org/x/mod v0.14.0 // indirect
-	golang.org/x/text v0.14.0
+	golang.org/x/mod v0.37.0 // indirect
+	golang.org/x/text v0.39.0
 )
